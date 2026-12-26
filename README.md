@@ -1,28 +1,108 @@
-# 💫 About Me:
-🎓 B.Tech student at IIIT Kota (Artificial Intelligence & Data Engineering)<br>
-🔭 Building real-world AI/ML applications<br>
-🌱 Exploring Deep Learning, LLMs, RAG and Generative AI<br>
-🧠 Strengthening DSA and competitive programming<br>
-🏆 Smart India Hackathon: cleared the college-level internal round<br>
-🤝 Open to internships, hackathons and collaborations
+```md
+<div align="center">
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saurabh-kriplani-bb10a0324/) [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:saurabhkriplani022@gmail.com)
+# ☠️ S A U R A B H  K R I P L A N I
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white) ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white) ![Scikit-Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-404D59?style=for-the-badge&logo=express&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-121011?style=for-the-badge&logo=github&logoColor=white) ![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=22&duration=2500&pause=700&color=00FF41&center=true&vCenter=true&width=650&lines=Wake+up%2C+Developer...;Welcome+to+my+Digital+Universe;AI+%7C+Machine+Learning+%7C+Python;Turning+Ideas+into+Intelligence;sudo+make+the+future" />
 
-# 🚀 Featured Projects:
-| Project | Highlights |
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:003B00,100:00FF41&height=120&section=header" width="100%" />
+
+</div>
+
+```bash
+$ whoami
+Saurabh Kriplani
+
+$ role
+AI & Machine Learning Enthusiast | Python Developer
+
+$ mission
+Building intelligent systems and exploring the future of AI.
+
+$ status
+[ ONLINE ] Learning • Building • Experimenting
+```
+
+## 🟢 ABOUT_ME
+
+- 🤖 Exploring Artificial Intelligence & Machine Learning.
+- 🧠 Learning Deep Learning and Generative AI.
+- 🐍 Building projects using Python.
+- ⚡ Solving Data Structures & Algorithms problems.
+- 🔬 Interested in Data Science and intelligent systems.
+- 🤝 Open to collaborations and hackathons.
+
+## ⚙️ TECH_STACK
+
+<div align="center">
+
+<img src="https://skillicons.dev/icons?i=python,js,git,github,jupyter&theme=dark" />
+
+</div>
+
+**Core interests**
+
+`Machine Learning` `Data Science` `Deep Learning` `Generative AI` `DSA`
+
+## 💻 FEATURED_PROJECTS
+
+| Project | Description |
 |---|---|
-| 🌧️ [Monsoon Rainfall Forecasting](https://github.com/SaurabhKriplani/rainfall-prediction-system) | XGBoost bias correction; RMSE 16.22 → 13.76; ROC-AUC 0.9432 (extremely heavy rain) |
-| 📄 [AI-Powered OCR](https://github.com/SaurabhKriplani/AI-OCR) | PaddleOCR text extraction; [live demo](https://ai-ocr-gamma.vercel.app/) |
-| 🏥 MediAlloc | ICU bed allocation with Q-Learning, DQN and Maskable PPO |
-| 🎬 Movie Recommender | Content-based, cosine similarity, Streamlit |
+| 🎬 Movies Recommender System | Movie recommendation project |
+| 🏥 MediBook | Healthcare-related project |
+| 📩 SMS Spam Classifier | Spam message classification |
+| 🐶 Dog vs Cat Classifier | Image classification |
+| 🔍 Duplicate Question Quora | Duplicate question detection |
 
-# 📊 GitHub Stats:
-![GitHub stats](./profile/stats.svg)<br>
-![Top languages](./profile/top-langs.svg)
+[Explore Movies Recommender System](https://github.com/SaurabhKriplani/Movies-Recommender-System-code)
 
----
-[![Visitors](https://visitcount.itsvg.in/api?id=SaurabhKriplani&icon=0&color=0)](https://visitcount.itsvg.in)
+## 📊 GITHUB_ANALYTICS
+
+<div align="center">
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=SaurabhKriplani&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=000000" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaurabhKriplani&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=000000" />
+
+<img width="75%" src="https://streak-stats.demolab.com?user=SaurabhKriplani&theme=dark&hide_border=true&background=000000&ring=00FF41&fire=00FF41&currStreakLabel=00FF41" />
+
+</div>
+
+## 🏆 GITHUB_TROPHIES
+
+<div align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=SaurabhKriplani&theme=matrix&no-frame=true&no-bg=true&margin-w=5" width="100%" />
+
+</div>
+
+## 🐍 CONTRIBUTION_MATRIX
+
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/SaurabhKriplani/SaurabhKriplani/output/github-contribution-grid-snake-dark.svg" width="100%" />
+
+</div>
+
+## 📈 ACTIVITY_GRAPH
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=SaurabhKriplani&bg_color=000000&color=00FF41&line=00FF41&point=FFFFFF&area=true&hide_border=true" width="100%" />
+
+## 👁️ SYSTEM_VISITORS
+
+<div align="center">
+
+<img src="https://komarev.com/ghpvc/?username=SaurabhKriplani&label=SYSTEM+VISITORS&color=00FF41&style=for-the-badge" />
+
+</div>
+
+<div align="center">
+
+### `01010100 01001000 01000101 00100000 01000110 01010101 01010100 01010101 01010010 01000101 00100000 01001001 01010011 00100000 01000011 01001111 01000100 01000101`
+
+**ACCESS GRANTED // KEEP BUILDING // STAY CURIOUS**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B00,100:000000&height=100&section=footer" width="100%" />
+
+</div>
+```

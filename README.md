@@ -1,117 +1,74 @@
-# Hey, I'm Saurabh Kriplani 👋
+# Saurabh Kriplani
 
-### AI/ML Engineer in the Making | Deep Learning | Generative AI | Python Developer
+**AI/ML Engineer · Deep Learning · Generative AI · Python**
 
-I'm a **B.Tech student at IIIT Kota (Artificial Intelligence & Data Engineering)** passionate about building intelligent, data-driven solutions to real-world problems.
+B.Tech student in Artificial Intelligence & Data Engineering at IIIT Kota. I build data-driven applications across machine learning, deep learning and generative AI, from model development to deployment.
 
-I enjoy working at the intersection of Machine Learning, Deep Learning, and Generative AI, turning ideas into practical applications.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saurabh-kriplani-bb10a0324/)
+[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:saurabhkriplani022@gmail.com)
 
-- 🔭 Building real-world AI/ML applications and intelligent systems.
-- 🌱 Exploring Deep Learning, LLMs, RAG, and Generative AI.
-- 🧠 Strengthening my problem-solving skills through DSA and competitive programming.
-- 🏆 Participated in Smart India Hackathon (SIH) – cleared the college-level internal round.
-- 🤝 Open to interesting projects, hackathons, collaborations, and internship opportunities.
+**Currently:** exploring LLMs and RAG, strengthening DSA and competitive programming, and **open to internships and collaborations**.
 
 ---
 
-### 🛠️ Tech Stack & Tools
+## Featured Projects
 
-**Programming Languages**
+### [Regime-Aware Monsoon Rainfall Forecast Post-Processing](https://github.com/SaurabhKriplani/rainfall-prediction-system)
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+A machine learning system that corrects bias in raw weather forecasts.
 
-**AI / Machine Learning**
+- Integrated GFS, IMD and ERA5 datasets with weather-regime-aware XGBoost bias correction
+- Reduced RMSE by 15.2% (16.22 → 13.76)
+- Achieved 0.9432 ROC-AUC for extremely heavy rainfall classification
+- Delivered as a web application with FastAPI and React
 
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=python&logoColor=white)
+`Python` `XGBoost` `Pandas` `NumPy` `FastAPI` `React`
 
-Machine Learning • Deep Learning • NLP • Computer Vision • Generative AI • RAG • LLM Applications
+### [AI-Powered OCR System](https://github.com/SaurabhKriplani/AI-OCR) · [Live Demo](https://ai-ocr-gamma.vercel.app/)
 
-**Development & Tools**
+A web application that extracts text from images and documents.
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
+- Implemented text extraction with PaddleOCR
+- Developed a backend API for document processing
+- Built and deployed the web interface
 
----
+`Python` `PaddleOCR` `FastAPI` `Node.js` `Express.js` `React` `Vercel`
 
-### 🚀 Featured Projects
+### MediAlloc: Healthcare Resource Allocation
 
-#### 🌧️ 1. Regime-Aware AI Post-Processing of Monsoon Rainfall Forecasts
+A collaborative hackathon project applying reinforcement learning to ICU bed allocation.
 
-**[Rainfall Prediction System](https://github.com/SaurabhKriplani/rainfall-prediction-system)**
+- Compared Q-Learning, DQN and Maskable PPO against baseline strategies
+- Focused on resource utilization and patient-priority-aware allocation
 
-An AI-powered rainfall forecasting post-processing system designed to improve raw weather forecasts using machine learning.
+`Python` `Reinforcement Learning` `Q-Learning` `DQN` `PPO`
 
-- Integrated GFS, IMD, and ERA5 weather datasets.
-- Implemented weather-regime-aware XGBoost bias correction.
-- Reduced RMSE from **16.22 to 13.76 (15.22% improvement)**.
-- Achieved ROC-AUC of **0.9432** for extremely heavy rainfall classification.
-- Built an application using FastAPI and React.
+### Movie Recommendation System
 
-**Tech:** Python, XGBoost, Pandas, NumPy, FastAPI, React
+A content-based recommender that ranks movies by feature similarity.
 
-#### 📄 2. AI-Powered OCR System
-
-**[AI-OCR – GitHub](https://github.com/SaurabhKriplani/AI-OCR) | [Live Demo](https://ai-ocr-gamma.vercel.app/)**
-
-An intelligent document text extraction application that uses Optical Character Recognition to extract information from images and documents.
-
-- Implemented OCR-based text extraction using PaddleOCR.
-- Developed an API backend for processing uploaded documents.
-- Built and deployed a web-based interface.
-
-**Tech:** Python, PaddleOCR, FastAPI, Node.js, Express.js, React, Vercel
-
-#### 🏥 3. MediAlloc – Intelligent Healthcare Resource Allocation
-
-A reinforcement learning-based healthcare resource allocation project developed as part of a collaborative hackathon initiative.
-
-- Explores intelligent ICU bed allocation using reinforcement learning.
-- Compares Q-Learning, DQN, and Maskable PPO against baseline strategies.
-- Focuses on resource utilization and patient priority-aware allocation.
-
-**Tech:** Python, Reinforcement Learning, Q-Learning, DQN, PPO
-
-#### 🎬 4. Movie Recommendation System
-
-A content-based movie recommendation application that suggests movies based on similarity between movie features.
-
-**Tech:** Python, Pandas, Scikit-learn, Cosine Similarity, Streamlit
+`Python` `Pandas` `Scikit-learn` `Cosine Similarity` `Streamlit`
 
 ---
 
-### 📊 GitHub Statistics
+## Technical Skills
+
+| Area | Technologies |
+|---|---|
+| **Languages** | Python, C++, C, SQL, JavaScript |
+| **AI / ML** | Machine Learning, Deep Learning, NLP, Computer Vision, Generative AI, RAG, LLM Applications |
+| **Libraries** | TensorFlow, Scikit-learn, Pandas, NumPy, Matplotlib |
+| **Tools & Frameworks** | Git, GitHub, FastAPI, Streamlit, Jupyter |
+
+## Achievements
+
+- Smart India Hackathon (SIH): cleared the college-level internal round
+
+---
+
+## GitHub Activity
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=SaurabhKriplani&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaurabhKriplani&layout=compact&theme=tokyonight&hide_border=true" />
+  <img height="165" alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=SaurabhKriplani&show_icons=true&hide_border=true" />
+  <img height="165" alt="Top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SaurabhKriplani&layout=compact&hide_border=true" />
 </p>
-
-<p align="center">
-  <img width="90%" src="https://github-readme-streak-stats.herokuapp.com/?user=SaurabhKriplani&theme=tokyonight&hide_border=true" />
-</p>
-
----
-
-### 🤝 Let's Connect!
-
-I'm always interested in connecting with fellow developers, AI enthusiasts, and people working on exciting ideas.
-
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/SaurabhKriplani)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/saurabh-kriplani-bb10a0324/)
-
-📧 **Email:** saurabhkriplani022@gmail.com
-
----
-
-⭐ *Building, learning, experimenting, and getting better every day.*

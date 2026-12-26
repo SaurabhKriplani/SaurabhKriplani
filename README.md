@@ -1,5 +1,4 @@
-```md
-<div align="center">
+ <div align="center">
 
 # ☠️ S A U R A B H  K R I P L A N I
 
@@ -105,4 +104,3 @@ $ status
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00FF41,50:003B00,100:000000&height=100&section=footer" width="100%" />
 
 </div>
-```
